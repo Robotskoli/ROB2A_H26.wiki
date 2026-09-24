@@ -1,4 +1,4 @@
 # Vex v5 C++
 
-![VEX](![alt](url)
+![VEX](v5-clawbot_1.png)
 
