@@ -95,4 +95,8 @@ sem það tekur að fá endurkast deilt með 2
 1. notað til að skynja stöðu á t.d armi
 1. virkni er 0 til 265 °
 
+#### Rafhlaða
+1. Efnasamsetning LFP eða LiFePO4
+1. Orkurýmd 12,8 Wh
+
 
