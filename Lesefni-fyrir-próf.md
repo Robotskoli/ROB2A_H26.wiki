@@ -20,6 +20,7 @@ Lesefnið er hér fyrir próf:
 1. [Sónar](https://kb.vex.com/hc/en-us/articles/360038608771-Using-the-V5-3-Wire-UltraSonic-Range-Finder)
 1. [Rofi](https://kb.vex.com/hc/en-us/articles/360038026831-Using-the-V5-3-Wire-Bumper-Switch-v2-Limit-Switch)
 1. [Potentiometer](https://kb.vex.com/hc/en-us/articles/360039090591-Using-the-V5-3-Wire-Potentiometer)
+1. [Rafhlöður](https://kb.vex.com/hc/en-us/articles/360035589732-V5-Battery-Overview)
 1. [Klasasafn Vex v5 C++](https://api.vex.com/v5/home/cpp/index.html)
 
 ### Vísindaleg afðerð.
